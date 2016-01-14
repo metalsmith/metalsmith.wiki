@@ -1,3 +1,11 @@
 # Metalsmith Blog Guide
 
 This guide outlines an approach to building a full blog with all the features of posts, tagging, and categories that you might find in a platform like WordPress. In fact, in this guide you'll be able to mimic a full WordPress site and leverage the Metalsmith ecosystem of plugins to build a blog without the painful experience of developing with WordPress. You'll also get to see a few cool CMS cloud APIs that allow you to manage your content from the cloud. We'll look at how to get the best performance out of the site and how to deploy it on something like S3.
+
+## Goals
+
+#### Themes
+- Create a unique look for your Metalsmith site
+- Take advantage of templates, template tags, and the WordPress Loop to generate different website results and looks
+- Provide alternative templates for specific site features, such as category pages and search result pages
+- Quickly switch between two site layouts, or to take advantage of a Theme or style switcher to allow site owners to change the look of your site
