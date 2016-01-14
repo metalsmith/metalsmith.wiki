@@ -24,6 +24,13 @@ This guide outlines an approach to building a full blog with all the features of
 
 #### Plugins
 
+- Shortcodes
+  - [metalsmith-flexible-shortcodes](https://github.com/RobinThrift/metalsmith-flexible-shortcodes)
+- Bundled Javascript Widgets
+  - [metalsmith-webpack](https://github.com/christophercliff/metalsmith-webpack)
+  - [metalsmith-browserify](https://github.com/mpd106/metalsmith-browserify)
+
+
 #### Themes
 - Create a unique look for your Metalsmith site
 - Take advantage of templates, template tags, and the WordPress Loop to generate different website results and looks
