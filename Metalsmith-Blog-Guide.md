@@ -4,8 +4,30 @@ This guide outlines an approach to building a full blog with all the features of
 
 ## Goals
 
+#### Blog Features
+
+#### Templates
+- Blog
+- Single Post
+- [Page](https://codex.wordpress.org/Pages)
+- [Categories](https://codex.wordpress.org/Category_Templates)
+- [Tags](https://codex.wordpress.org/Tag_Templates)
+- [Author](https://codex.wordpress.org/Author_Templates)
+- Archives
+- Search
+- Attachment
+- 404
+
+#### Plugins
+
 #### Themes
 - Create a unique look for your Metalsmith site
 - Take advantage of templates, template tags, and the WordPress Loop to generate different website results and looks
 - Provide alternative templates for specific site features, such as category pages and search result pages
 - Quickly switch between two site layouts, or to take advantage of a Theme or style switcher to allow site owners to change the look of your site
+
+#### Security
+
+#### Performance
+
+#### Deployment
