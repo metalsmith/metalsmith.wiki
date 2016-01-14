@@ -18,7 +18,9 @@ This guide outlines an approach to building a full blog with all the features of
 - Attachment
 - 404
 - RSS Feed
+  - [metalsmith-feed](https://github.com/hurrymaplelad/metalsmith-feed)
 - Sitemap
+  - [metalsmith-sitemap](https://github.com/ExtraHop/metalsmith-sitemap)
 
 #### Plugins
 
