@@ -31,3 +31,5 @@ This guide outlines an approach to building a full blog with all the features of
 #### Performance
 
 #### Deployment
+
+### Translation Support
