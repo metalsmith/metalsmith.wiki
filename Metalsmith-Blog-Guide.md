@@ -26,6 +26,11 @@ This guide outlines an approach to building a full blog with all the features of
 - Provide alternative templates for specific site features, such as category pages and search result pages
 - Quickly switch between two site layouts, or to take advantage of a Theme or style switcher to allow site owners to change the look of your site
 
+#### CMS APIs
+
+- [contentful-metalsmith](https://github.com/contentful-labs/contentful-metalsmith)
+- [metalsmith-firebase](https://github.com/cameronjroe/metalsmith-firebase)
+
 #### Security
 
 #### Performance
