@@ -32,4 +32,4 @@ This guide outlines an approach to building a full blog with all the features of
 
 #### Deployment
 
-### Translation Support
+#### Translation Support
