@@ -17,6 +17,8 @@ This guide outlines an approach to building a full blog with all the features of
 - Search
 - Attachment
 - 404
+- RSS Feed
+- Sitemap
 
 #### Plugins
 
@@ -30,6 +32,8 @@ This guide outlines an approach to building a full blog with all the features of
 
 - [contentful-metalsmith](https://github.com/contentful-labs/contentful-metalsmith)
 - [metalsmith-firebase](https://github.com/cameronjroe/metalsmith-firebase)
+
+#### SEO
 
 #### Security
 
