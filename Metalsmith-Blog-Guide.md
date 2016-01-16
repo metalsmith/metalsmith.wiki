@@ -7,29 +7,42 @@ This guide outlines an approach to building a full blog with all the features of
 #### Blog Features
 
 #### Templates
-- Blog
+- Blog (Posts)
+  - Create collections of posts [metalsmith-collections](https://github.com/segmentio/metalsmith-collections)
+  - Create paginated collection groupings [metalsmith-paginate](https://github.com/RobinThrift/metalsmith-paginate)
+  - Transform markdown to html (content) [metalsmith-markdown](https://github.com/segmentio/metalsmith-markdown) 
+  - Render content into templates [metalsmith-layouts](https://github.com/superwolff/metalsmith-layouts)
 - Single Post
+	- Create excerpts [metalsmith-excerpts](https://github.com/segmentio/metalsmith-excerpts)
 - [Page](https://codex.wordpress.org/Pages)
 - [Categories](https://codex.wordpress.org/Category_Templates)
 - [Tags](https://codex.wordpress.org/Tag_Templates)
+  - [metalsmith-tags](https://github.com/totocaster/metalsmith-tags)
 - [Author](https://codex.wordpress.org/Author_Templates)
 - Archives
 - Search
 - Attachment
 - 404
 - RSS Feed
-  - [metalsmith-rss](https://github.com/MoOx/metalsmith-rss)
+  - [metalsmith-feed](https://github.com/hurrymaplelad/metalsmith-feed)
 - Sitemap
   - [metalsmith-sitemap](https://github.com/ExtraHop/metalsmith-sitemap)
 
 #### Plugins
 
+- Metadata
+  - [metalsmith-metadata](https://github.com/segmentio/metalsmith-metadata)
+  - Leverage the time from [moment](https://github.com/moment/moment/)
 - Shortcodes
   - [metalsmith-flexible-shortcodes](https://github.com/RobinThrift/metalsmith-flexible-shortcodes)
 - Bundled Javascript Widgets
   - [metalsmith-webpack](https://github.com/christophercliff/metalsmith-webpack)
   - [metalsmith-browserify](https://github.com/mpd106/metalsmith-browserify)
-
+- Tag cloud
+- Blogroll
+- Categories
+- Social Share
+  - [AddToAny](https://www.addtoany.com/)
 
 #### Themes
 - Create a unique look for your Metalsmith site
@@ -43,10 +56,13 @@ This guide outlines an approach to building a full blog with all the features of
 - [metalsmith-firebase](https://github.com/cameronjroe/metalsmith-firebase)
 
 #### SEO
+- Permalinks
+  - [metalsmith-permalinks](https://github.com/segmentio/metalsmith-permalinks)
 
 #### Security
 
 #### Performance
+- [metalsmith-html-minifier](https://github.com/whymarrh/metalsmith-html-minifier)
 
 #### Deployment
 
