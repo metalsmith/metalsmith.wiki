@@ -65,5 +65,6 @@ This guide outlines an approach to building a full blog with all the features of
 - [metalsmith-html-minifier](https://github.com/whymarrh/metalsmith-html-minifier)
 
 #### Deployment
+- [metalsmith-s3](https://github.com/mwishek/metalsmith-s3)
 
 #### Translation Support
