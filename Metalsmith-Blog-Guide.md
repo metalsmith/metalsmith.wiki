@@ -61,6 +61,7 @@ This guide outlines an approach to building a full blog with all the features of
 #### Security
 
 #### Performance
+- [metalsmith-gzip](https://github.com/ludovicofischer/metalsmith-gzip)
 - [metalsmith-html-minifier](https://github.com/whymarrh/metalsmith-html-minifier)
 
 #### Deployment
