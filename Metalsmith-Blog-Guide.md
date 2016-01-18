@@ -11,8 +11,8 @@ This guide outlines an approach to building a full blog with all the features of
   - Transform markdown to html (content) [metalsmith-markdown](https://github.com/segmentio/metalsmith-markdown) 
   - Render content into templates [metalsmith-layouts](https://github.com/superwolff/metalsmith-layouts)
 - Single Post
-        - Date [metalsmith-jekyll-dates](https://github.com/fortes/metalsmith-jekyll-dates)
-	- Create excerpts [metalsmith-excerpts](https://github.com/segmentio/metalsmith-excerpts)
+  - Date [metalsmith-jekyll-dates](https://github.com/fortes/metalsmith-jekyll-dates)
+  - Create excerpts [metalsmith-excerpts](https://github.com/segmentio/metalsmith-excerpts)
 - [Page](https://codex.wordpress.org/Pages)
 - [Categories](https://codex.wordpress.org/Category_Templates)
 - [Tags](https://codex.wordpress.org/Tag_Templates)
