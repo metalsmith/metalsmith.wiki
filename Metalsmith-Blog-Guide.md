@@ -38,6 +38,7 @@ This guide outlines an approach to building a full blog with all the features of
   - [metalsmith-webpack](https://github.com/christophercliff/metalsmith-webpack)
   - [metalsmith-browserify](https://github.com/mpd106/metalsmith-browserify)
 - Tag cloud
+  - [metalsmith-wordcloud](https://github.com/ericstiles/metalsmith-wordcloud)
 - Blogroll
 - Categories
 - Social Share
@@ -53,6 +54,7 @@ This guide outlines an approach to building a full blog with all the features of
 
 - [contentful-metalsmith](https://github.com/contentful-labs/contentful-metalsmith)
 - [metalsmith-firebase](https://github.com/cameronjroe/metalsmith-firebase)
+- [metalsmith-prismic](https://github.com/mbanting/metalsmith-prismic)
 
 #### SEO
 - Permalinks
