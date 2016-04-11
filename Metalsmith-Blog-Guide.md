@@ -6,13 +6,13 @@ This guide outlines an approach to building a full blog with all the features of
 
 #### Templates
 - Blog (Posts)
-  - Create collections of posts [metalsmith-collections](https://github.com/segmentio/metalsmith-collections)
-  - Create paginated collection groupings [metalsmith-paginate](https://github.com/RobinThrift/metalsmith-paginate)
-  - Transform markdown to html (content) [metalsmith-markdown](https://github.com/segmentio/metalsmith-markdown) 
-  - Render content into templates [metalsmith-layouts](https://github.com/superwolff/metalsmith-layouts)
+  - [metalsmith-collections](https://github.com/segmentio/metalsmith-collections)
+  - [metalsmith-paginate](https://github.com/RobinThrift/metalsmith-paginate)
+  - [metalsmith-markdown](https://github.com/segmentio/metalsmith-markdown) 
+  - [metalsmith-layouts](https://github.com/superwolff/metalsmith-layouts)
 - Single Post
-  - Extract date and slug from filename [metalsmith-jekyll-dates](https://github.com/fortes/metalsmith-jekyll-dates)
-  - Create excerpts [metalsmith-excerpts](https://github.com/segmentio/metalsmith-excerpts)
+  - [metalsmith-jekyll-dates](https://github.com/fortes/metalsmith-jekyll-dates)
+  - [metalsmith-excerpts](https://github.com/segmentio/metalsmith-excerpts)
 - [Page](https://codex.wordpress.org/Pages)
 - [Categories](https://codex.wordpress.org/Category_Templates)
 - [Tags](https://codex.wordpress.org/Tag_Templates)
@@ -31,7 +31,7 @@ This guide outlines an approach to building a full blog with all the features of
 
 - Metadata
   - [metalsmith-metadata](https://github.com/segmentio/metalsmith-metadata)
-  - Leverage the time from [moment](https://github.com/moment/moment/)
+  - [moment](https://github.com/moment/moment/)
 - Shortcodes
   - [metalsmith-flexible-shortcodes](https://github.com/RobinThrift/metalsmith-flexible-shortcodes)
 - Bundled Javascript Widgets
@@ -57,8 +57,7 @@ This guide outlines an approach to building a full blog with all the features of
 - [metalsmith-prismic](https://github.com/mbanting/metalsmith-prismic)
 
 #### SEO
-- Permalinks
-  - [metalsmith-permalinks](https://github.com/segmentio/metalsmith-permalinks)
+- [metalsmith-permalinks](https://github.com/segmentio/metalsmith-permalinks)
 
 #### Security
 
